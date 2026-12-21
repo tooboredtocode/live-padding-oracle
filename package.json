@@ -12,14 +12,14 @@
   },
   "dependencies": {
     "@iconify-json/fa7-solid": "^1.2.5",
-    "sass": "^1.109.0"
+    "sass": "^2.1.0"
   },
   "devDependencies": {
     "@nuxt/devtools": "latest",
     "@nuxt/icon": "2.6.5",
     "nuxt": "^4.7.1",
     "vue": "^3.5.47",
-    "vue-router": "^5.7.0"
+    "vue-router": "^5.7.5"
   },
   "version": "1.0.0",
   "author": "tooboredtocode <bored-coder@tooboredtocode.dev>"
